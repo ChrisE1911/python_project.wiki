@@ -1,1 +1,1 @@
-<img width="1483" alt="UPDATED_group08_MidCupid" src="https://user-images.githubusercontent.com/95503033/218175289-8d1a7414-50c3-48dd-882f-b4cca78a38ac.png">
+<img width="1484" alt="UPADATED_DB_SCHEMA" src="https://user-images.githubusercontent.com/95503033/218222210-5ba28e0b-abfd-43da-9c4b-ef4b73b2850b.png">

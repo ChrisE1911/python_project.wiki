@@ -1,1 +1,1 @@
-<img width="1473" alt="Screen Shot 2023-02-10 at 3 39 41 PM" src="https://user-images.githubusercontent.com/95503033/218222366-2bddf066-6e4c-47ab-a326-f2721f7128ed.png">
+<img width="1452" alt="UPDATED(SCHEMA)_Screen Shot 2023-02-11 at 10 29 17 AM" src="https://user-images.githubusercontent.com/95503033/218278606-b127047e-462b-479b-add9-e25b029f0b8e.png">

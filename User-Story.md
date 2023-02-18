@@ -3,26 +3,27 @@ As a single person, I am looking for people to date according to my own personal
 ### Profile Set-up
 
 * After creating an account, I am taken to the profile set-up page where I can input relevant information such as age, orientation, location, occupation, etc. Some of these can be typed in, some are dropdown menus.
-* There is a button that lets me add a profile picture that lets me identify myself on the site and for other users to identify me. I can then put an image url into the field.
+* There is a button that lets me add a profile picture that lets me identify myself on the site and for other users to identify me. I can then put an image URL into the field.
 * I can also add additional pictures to display my personality, such as pictures of me on vacation, engaging in hobbies, or pets. I can change these later when viewing my profile, where there will be an 'Edit' button by each element.
 
 ### Questions
-* After the initial profile setup, the site takes me to a new page and begins a series of more specific questions to gauge my personal preferences, such as “What is your ideal first date?” or “Would you rather go camping or go to Paris?”. 
-* I can click “yes” or “no” on these questions then “submit” to move to the next question.
-* Later I can create my own questions that other users can answer by navigating to my profile and clicking "Ask your own questions".
-* After clicking it I am taken to a form that lets me type out my own questions. I can then answer the question for myself after creation.
+* After the initial profile setup, the site takes me to the Discover page which has a "Questions" tab at the top. Clicking it begins a series of more specific questions to gauge my personal preferences, such as “Do you like pizza?” or “Would you ever consider living in a city?”. 
+* I can click “yes” or “no” on these questions then “submit” an answer.
+* I can click the "Update" button on an answered question that will let me switch my answer.
+* If I want to leave a question unanswered because I am not sure of the answer, I can click "Delete" to revert the question to an unanswered state.
+* A counter to the left of the questions calculates what percentage of the total questions I have answered.
 
 ### Viewing Profiles
-* After answering the initial questionnaire, I can then move on to the main page, which displays a queue of people that MidCupid has matched me with based on my profile and answers. 
-* The queue shows an enlarged profile picture and basic info such as name, age, location, and a short bio. 
-* I can scroll down to see more details like their other photos, preferences, career status, or even their own answers to the questionnaire. There is also a very noticeable like and dislike button.
-* I want to check my own profile. I click on my profile picture in the navigation bar.
-* I am taken to a new page for my profile which is a preview of what other users see when I am in their queue.
-* Each photo is displayed with an Edit button next to it, which allows me to change the url or delete the picture entirely.
-* Other profile elements in text format (like occupation and bio) also have an Edit button next to them, which will allow me to type or select to change them.
+* The "main page" of the site is "Discover", which has a tab at the top. I am taken to Discover after initial profile creation. Discover displays a queue of other users of MidCupid that I have not liked/passed yet. 
+* The queue shows an enlarged profile picture and basic info such as name, age, location, and a short bio. If the user has more than one picture, I can scroll horizontally on the profile picture to cycle through their gallery of pictures. 
+* I can scroll down to see more details like their preferences, career status, or even their own answers to the questionnaire. There is also a very noticeable "Like" and "Pass" button at the top.
+* I want to check my own profile. I click on the profile Icon in the top right of the navigation bar.
+* I am taken to a new page for my profile which is a preview of what other users see when I am in their queue, including the photo gallery with my profile picture first.
+* At the top is an Edit Profile and Edit Pictures button.
+* Edit Profile takes me to a form where I can edit my personal information I created after signup.
+* Edit Pictures takes me to a page where I can click Delete or add another URL for a picture. The first picture in the list is designated as my profile picture. If I add a URL that cannot be read as a picture for some reason MidCupid lets me know with a default error image. I can have up to 10 pictures.
 
 ### Likes/Dislikes
-* If I like a user in my queue, I click the like button, and then the queue moves to the next user. 
-* Later, I may receive a notification that the user I liked also clicked like when seeing my profile. 
-* If I do not wish to date the next user, I can click the dislike button, and then the queue moves to the next user. 
-* The queue will never show me that disliked user again unless I go to my like/dislike history and undo it.
+* If I like a user in my Discover queue, I click the Like button, and then the queue moves to the next user.  
+* If I do not wish to date the next user, I can click the Pass button, and then the queue moves to the next user. The queue will never show me a Passed user again.
+* I can click the Likes tab in the Navigation bar at the top to view a list of all the people I have liked, displaying them as small cards with a name and their profile picture. If I change my mind I can click Delete to get rid of them and that user will be put back in the Discover queue.

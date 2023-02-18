@@ -22,18 +22,17 @@ MidCupid, an OKCupid clone, is a website for users to meet other users to date b
 
 * Users can answer questions provided by the website about their own personalities/interests.
 * Users can edit or delete their answers if they change their minds.
-* Users can submit their own custom questions that they would like other prospective matches to answer.
 
-## 4. Adding, updating, deleting personal pictures
+## 4. Adding and deleting personal pictures
 
-* Users can create/edit a profile picture that will primarily represent them to other users.
-* Users can create/edit additional pictures that other users can see to get to know them.
-* Users can view their own and other users' pictures.
+* Users can create a profile picture that will primarily represent them to other users.
+* Users can create additional pictures that other users can see to get to know them.
+* Users can view their own and other users' pictures in a scrolling gallery component.
 * Users can delete their own pictures.
 
-## 5. Liking/Disliking
+## 5. Liking/Passing
 
-* If a user wants to match with another user, they can "like" that users profile when it appears in their queue.
-* If a user does not want to match, they can "dislike" and the queue will move to the next user.
-* The user can view a list of the users they have liked/disliked.
-* A user can undo a like/dislike if they change their minds by clicking the like/dislike button a second time.
+* If a user wants to match with another user, they can "Like" that users profile when it appears in their queue.
+* If a user does not want to match, they can "Pass" and the queue will move to the next user, never showing the Passed user to them again.
+* The user can view a list of the users they have liked.
+* A user can undo a like if they change their minds by clicking the Delete button.
